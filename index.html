@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Password Strength Checker</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Background Bubbles -->
+    <div class="bubbles">
+        <div class="bubble"></div>
+        <div class="bubble"></div>
+        <div class="bubble"></div>
+        <div class="bubble"></div>
+        <div class="bubble"></div>
+        <div class="bubble"></div>
+    </div>
+    
+    <!-- Navigation Bar -->
+    <nav>
+        <div class="logo">Ravi Lodhi</div>
+        <div class="nav-links">
+            <a href="https://github.com/yourusername" target="_blank" title="GitHub">
+                <i class="fab fa-github"></i>
+            </a>
+            <a href="https://linkedin.com/in/yourusername" target="_blank" title="LinkedIn">
+                <i class="fab fa-linkedin"></i>
+            </a>
+            <a href="mailto:ravi.lodhi@example.com" title="Email">
+                <i class="fas fa-envelope"></i>
+            </a>
+            <a href="tel:+1234567890" title="Phone">
+                <i class="fas fa-phone"></i>
+            </a>
+        </div>
+    </nav>
+    
+    <!-- Main Content -->
+    <div class="container">
+        <div class="header">
+            <h1><i class="fas fa-lock"></i> SecurePass</h1>
+            <p>Check your password strength in real-time</p>
+        </div>
+        
+        <div class="content">
+            <div class="input-group">
+                <input type="password" id="password-input" placeholder="Enter your password">
+                <button type="button" class="toggle-visibility" id="toggle-visibility">
+                    <i class="fas fa-eye"></i>
+                </button>
+            </div>
+            
+            <div class="strength-meter">
+                <div class="strength-meter-fill" id="strength-meter-fill"></div>
+            </div>
+            
+            <div class="strength-text" id="strength-text"></div>
+            
+            <ul class="criteria-list" id="criteria-list">
+                <li id="length" data-length="8">
+                    <i class="fas fa-times"></i>
+                    At least 8 characters
+                </li>
+                <li id="uppercase">
+                    <i class="fas fa-times"></i>
+                    Contains uppercase letters
+                </li>
+                <li id="lowercase">
+                    <i class="fas fa-times"></i>
+                    Contains lowercase letters
+                </li>
+                <li id="number">
+                    <i class="fas fa-times"></i>
+                    Contains numbers
+                </li>
+                <li id="special">
+                    <i class="fas fa-times"></i>
+                    Contains special characters
+                </li>
+            </ul>
+        </div>
+    </div>
+    
+    <!-- Footer -->
+    <footer>
+        <div class="copyright">
+            &copy; 2023 Ravi Lodhi. All Rights Reserved.
+        </div>
+    </footer>
+
+     <script src="script.js"></script>
+</body>
+</html>
